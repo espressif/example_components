@@ -1,3 +1,7 @@
+## 3.3.10
+
+- Fix the deprecation warning about compatibility with CMake older than 3.10
+
 ## 3.3.9
 
 - Add more fields to the manifest of `cmp`
